@@ -1,0 +1,66 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "highway",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "1.3.0-1",
+        "old": "1.3.0-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "highway",
+        "old": "highway"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "1.3.0",
+        "old": "1.3.0"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 4,
+      "old_total": 4,
+      "removed": [],
+      "unchanged": [
+        "0001-Detect-clang-19-20-21-also-allow-user-override.patch",
+        "0002-Detect-not-yet-released-clang-22-for-users-building-.patch",
+        "0003-SVE-still-broken-on-Clang-22-msan-fail-on-svcnt.patch",
+        "highway-1.3.0.tar.gz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "460396a9145ca257d62ee0130237926eadefad383017be7f462b7b1330aa35af",
+      "exists_in_core": true,
+      "new_sha256": "460396a9145ca257d62ee0130237926eadefad383017be7f462b7b1330aa35af",
+      "old_lock_sha256": "460396a9145ca257d62ee0130237926eadefad383017be7f462b7b1330aa35af"
+    },
+    "spec_file": "highway.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "highway",
+  "run_id": "20260427T175349Z"
+}

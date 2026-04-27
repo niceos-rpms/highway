@@ -1,0 +1,4 @@
+e22bcc51378bc3bf0e0ae67fa83b6ab5f784f930f23e7bddcfee9d47ffec6652  0001-Detect-clang-19-20-21-also-allow-user-override.patch
+688d8bf3c0261aa6d887e13b14a0fba5c2f0c0ab57a6a8ca7770d4e3b8137f01  0002-Detect-not-yet-released-clang-22-for-users-building-.patch
+2a9ebfbab772db09a2a6c6eaaeec230e0172ccb02cf81d13d1b2a8126c4ea578  0003-SVE-still-broken-on-Clang-22-msan-fail-on-svcnt.patch
+07b3c1ba2c1096878a85a31a5b9b3757427af963b1141ca904db2f9f4afe0bc2  highway-1.3.0.tar.gz
